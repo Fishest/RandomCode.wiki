@@ -28,6 +28,7 @@ The network becomes stable after several epochs:
 ```
 Here is the result: 
 
+Looks pretty good, doesn't it?
 Now let's decrease the dimension of latent space:
 
 
