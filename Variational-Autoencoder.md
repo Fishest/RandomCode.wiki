@@ -1,2 +1,2 @@
 ## Introduction
-Briefly speaking, Variational Autoencoder is the neural network that can **encode** the image into a vector in the latent space $\mathbb(R)^2$
+Briefly speaking, Variational Autoencoder is the neural network that can **encode** the image into a vector in the latent space of **z** real numbers. The vector is supposed to assemble a random sample in a z-dimensional normal distribution.
