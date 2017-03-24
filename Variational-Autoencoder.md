@@ -55,10 +55,16 @@ The code for this session is [here](https://github.com/Fishest/RandomCode/tree/m
 ## Advanced VAE network
 In the basic network, both the Encoder and Decoder only consist of fully-connected layers and it's hard to discover any underlying visual structures. The natural way to solve this problem is to use Convolutional Layers to encode and Deconvolutional Layers to decode. For the encoder, I didn't use any Pooling layers because Pooling layers can easily lose information of the original image which might be useful when trying to reconstruct in the decoder.
 
+The code for the next sections are also in [here](https://github.com/Fishest/RandomCode/tree/master/ML/Tensorflow/VAE)
 ### Cifar-10 dataset AGAIN
 Now let's try this on the Cifar-10 dataset. The results are here
 
 ### CelebA dataset
+
+
+## Reference
+1. [Kvfran's blog post](http://kvfrans.com/variational-autoencoders-explained/) and [github](https://github.com/kvfrans/variational-autoencoder)
+2. [Tensorflow's tutorial on basic VAE](https://github.com/pkmital/tensorflow_tutorials/blob/master/notebooks/11_variational_autoencoder.ipynb)
 
 
 
