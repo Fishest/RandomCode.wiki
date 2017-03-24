@@ -11,7 +11,7 @@ Mnist dataset has images coded in 0 and 1, namely white and black.
 Let's try to run it with the basic network with **z = 100**. This is supposed to be a overkill because the image dimension is in 28*28 = 784, and we are merely compressing the data by a factor of 7. 
 
 The network becomes stable after several epochs:
-"""python
+'''python
 ('Epoch:', '0000', 'cost=', '7667393.486328125')
 ('Epoch:', '0001', 'cost=', '4704399.156250000')
 ('Epoch:', '0002', 'cost=', '4212229.031250000')
@@ -25,7 +25,7 @@ The network becomes stable after several epochs:
 ('Epoch:', '0010', 'cost=', '3575842.495117188')
 ('Epoch:', '0011', 'cost=', '3545074.799804688')
 ('Epoch:', '0012', 'cost=', '3524245.027832031')
-"""
+'''
 Here is the result: 
 
 Now let's decrease the dimension of latent space:
