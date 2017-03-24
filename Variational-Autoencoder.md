@@ -30,5 +30,17 @@ Here is the result:
 
 Looks pretty good, doesn't it?
 Now let's decrease the dimension of latent space:
+Here is when **z = 10**：
+
+Here is when **z = 2**:
+
+The observation here is that when **z** is as small as 2, the result is pretty decent. So the network basically learned how to represent the digits. The latent space is divided into several regions where each region represent a digit and the decoder can produce the corresponding one. 
+
+### Cifar-10 dataset
+Now let's improve the difficulty by using the Cifar dataset. Images in the Cifar dataset are in 32*32*3, with height and width being 32 pixels and 3 color channels. Now a single image has size 3072 and each color channel is in  0-255. Not only does the size becomes bigger, the representation is much more sophisticated than the Mnist dataset. Let's try to train using the basic fully connected network and see how this goes.
+
+TODO
+* [ ] Add the results of the cifar dataset trained on basic network
+
 
 
