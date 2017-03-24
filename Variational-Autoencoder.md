@@ -4,6 +4,9 @@ Briefly speaking, Variational Autoencoder is the neural network that can **encod
 If you haven't learned anything about VAE, [here](http://kvfrans.com/variational-autoencoders-explained/) is a good place to find explanation. The next sessions will assume the basic knowledge about VAE.
 
 ## Most Basic VAE network
-The most basic VAE network links the images, each flattened from a dim*dim matrix into $\sigma_{i=0}^{i=1}$
+The most basic VAE network links the images, each flattened from a image matrix into a single vector of length dim*dim. Then the input, of size [batch_size, dim*dim] is fed into 3 layers of fully connected layers. Then the last fully connected layers produce a mean and standard deviation vector in the latent space. 
+
+### Mnist dataset with 0,1 value in images
+Let's Start on Mnist dataset first.
 
 
