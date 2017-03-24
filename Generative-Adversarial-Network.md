@@ -8,3 +8,7 @@ Following sessions discuss whether this method works and how well it works in ce
 The code can be found [here](https://github.com/Fishest/RandomCode/tree/master/ML/Tensorflow/GAN)
 
 ## Cifar dataset
+The most interesting thing in training the Cifar dataset is that the network no longer works if the image is normalized. 
+
+
+## CelebA dataset
