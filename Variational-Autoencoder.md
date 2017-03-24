@@ -41,6 +41,24 @@ Now let's improve the difficulty by using the Cifar dataset. Images in the Cifar
 
 TODO
 * [ ] Add the results of the cifar dataset trained on basic network
+* [ ] Add the results of the greyscale of cifar dataset.
+Now we can see that the results are very bad after long epochs of training, and it seems that the network has already converged and can't improve anymore. Why this network works on Mnist dataset so well but can't work on Cifar dataset? Is it because the Cifar dataset is colored? To verify this, let's train the network using the greyscale of the original cifar images. 
+
+And here's the result:
+
+Still the results are pretty poor, so it doesn't have anything to do with whether the images are colored or not. Notice that the images are very blurry. 
+
+After thinking about it for a while, I think the major reason is that each color channel of each pixel in cifar dataset is from 0-255 with 256 distinct classes. When normalizing to the range [0,1], it can be viewed as a **float** or **double**. However the Mnist dataset only has 0 and 1, basically **integers**. The fully-connected network outputs **float** in range [0,1]. So in the case of Mnist dataset, its representation space is much much higher than required and therefore it can work so well even with latent space of dimension 2. However, in the case of cifar dataset, the output of the network and original image pixel data are both in the level of **floats**, so the network can only learn the contour of the image and show the blurry content.
+
+The code for this session is [here](https://github.com/Fishest/RandomCode/tree/master/ML/Tensorflow/VAE)
+
+## Advanced VAE network
+In the basic network, both the Encoder and Decoder only consist of fully-connected layers and it's hard to discover any underlying visual structures. The natural way to solve this problem is to use Convolutional Layers to encode and Deconvolutional Layers to decode. For the encoder, I didn't use any Pooling layers because Pooling layers can easily lose information of the original image which might be useful when trying to reconstruct in the decoder.
+
+### Cifar-10 dataset AGAIN
+Now let's try this on the Cifar-10 dataset. The results are here
+
+### CelebA dataset
 
 
 
