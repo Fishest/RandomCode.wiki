@@ -8,7 +8,8 @@ Following sessions discuss whether this method works and how well it works in ce
 The code can be found [here](https://github.com/Fishest/RandomCode/tree/master/ML/Tensorflow/GAN)
 
 ## Cifar dataset
-The most interesting thing in training the Cifar dataset is that the network no longer works if the image is normalized. 
+The most interesting thing in training the Cifar dataset is that the network no longer works if the image is normalized. The only difference is [here](https://github.com/Fishest/RandomCode/blob/master/ML/Tensorflow/GAN/cifar10.py#L52)
+
 Here is the result when the network is not normalized, input range 0-255:
 <p align="center">
   [[https://github.com/Fishest/RandomCode/blob/master/ML/Tensorflow/GAN/cifar-correct.gif]]
