@@ -38,10 +38,12 @@ The observation here is that when **z** is as small as 2, the result is pretty d
 
 ### Cifar-10 dataset
 Now let's improve the difficulty by using the Cifar dataset. Images in the Cifar dataset are in 32*32*3, with height and width being 32 pixels and 3 color channels. Now a single image has size 3072 and each color channel is in  0-255. Not only does the size becomes bigger, the representation is much more sophisticated than the Mnist dataset. Let's try to train using the basic fully connected network and see how this goes.
-
 TODO
-* [ ] Add the results of the cifar dataset trained on basic network
-* [ ] Add the results of the greyscale of cifar dataset.
+* [X] Add the results of the cifar dataset trained on basic network
+* [X] Add the results of the greyscale of cifar dataset.
+
+Results of cifar dataset on basic network:
+
 Now we can see that the results are very bad after long epochs of training, and it seems that the network has already converged and can't improve anymore. Why this network works on Mnist dataset so well but can't work on Cifar dataset? Is it because the Cifar dataset is colored? To verify this, let's train the network using the greyscale of the original cifar images. 
 
 And here's the result:
