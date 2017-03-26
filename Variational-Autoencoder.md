@@ -48,7 +48,7 @@ Now let's improve the difficulty by using the Cifar dataset. Images in the Cifar
 
 TODO
 * [X] Add the results of the cifar dataset trained on basic network
-* [ ] Add the results of the greyscale of cifar dataset.
+* [X] Add the results of the greyscale of cifar dataset.
 
 Results of cifar dataset on basic network:
 <p align="center">
@@ -64,7 +64,9 @@ Now we can see that the results are pretty blurry after long epochs of training,
 
 Why this network works on Mnist dataset so well but can't work on Cifar dataset? Is it because the Cifar dataset is colored? To verify this, let's train the network using the greyscale of the original cifar images. 
 And here's the result:
-
+<p align="center">
+  [[https://github.com/Fishest/RandomCode/blob/master/ML/githubwiki/VAE-greyscale-cifar-success.png]]
+</p>
 The same kind of **nan** error during train also occurred:
 <p align="center">
   [[https://github.com/Fishest/RandomCode/blob/master/ML/githubwiki/vae-cifar-nan-white.png]]
