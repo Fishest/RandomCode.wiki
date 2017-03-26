@@ -27,23 +27,35 @@ The network becomes stable after several epochs:
 ('Epoch:', '0012', 'cost=', '3524245.027832031')
 ```
 Here is the result: 
-
+<p align="center">
+  [[https://github.com/Fishest/RandomCode/blob/master/ML/githubwiki/VAE%20z%3D100.png]]
+</p>
 Looks pretty good, doesn't it?
 Now let's decrease the dimension of latent space:
 Here is when **z = 10**：
-
+<p align="center">
+  [[https://github.com/Fishest/RandomCode/blob/master/ML/githubwiki/VAE%20z%3D10.png]]
+</p>
 Here is when **z = 2**:
+<p align="center">
+  [[https://github.com/Fishest/RandomCode/blob/master/ML/githubwiki/VAE%20z%3D2.png]]
+</p>
 
 The observation here is that when **z** is as small as 2, the result is pretty decent. So the network basically learned how to represent the digits. The latent space is divided into several regions where each region represent a digit and the decoder can produce the corresponding one. 
 
 ### Cifar-10 dataset
-Now let's improve the difficulty by using the Cifar dataset. Images in the Cifar dataset are in 32*32*3, with height and width being 32 pixels and 3 color channels. Now a single image has size 3072 and each color channel is in  0-255. Not only does the size becomes bigger, the representation is much more sophisticated than the Mnist dataset. Let's try to train using the basic fully connected network and see how this goes.
+Now let's improve the difficulty by using the Cifar dataset. Images in the Cifar dataset are in 32*32*3, with height and width being 32 pixels and 3 color channels. Now a single image has size 3072 and each color channel is in  0-255. Not only does the size becomes bigger, the representation is much more sophisticated than the Mnist dataset. Let's try to train using the basic fully connected network and see how this goes. First let's do the greyscale of the cifar dataset so we can compare the result when there is only one color channel.
+
+Results of greyscale dataset:
+
 TODO
 * [X] Add the results of the cifar dataset trained on basic network
-* [X] Add the results of the greyscale of cifar dataset.
+* [ ] Add the results of the greyscale of cifar dataset.
 
 Results of cifar dataset on basic network:
-
+<p align="center">
+  [[https://github.com/Fishest/RandomCode/blob/master/ML/githubwiki/VAE-cifar-epoch20-100.png]]
+</p>
 Now we can see that the results are very bad after long epochs of training, and it seems that the network has already converged and can't improve anymore. Why this network works on Mnist dataset so well but can't work on Cifar dataset? Is it because the Cifar dataset is colored? To verify this, let's train the network using the greyscale of the original cifar images. 
 
 And here's the result:
