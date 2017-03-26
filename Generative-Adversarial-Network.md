@@ -14,7 +14,8 @@ Here is the result when the network is not normalized, input range 0-255:
   [[https://github.com/Fishest/RandomCode/blob/master/ML/Tensorflow/GAN/cifar-correct.gif]]
 </p>
 During training, the Discriminator loss is stable around 0.5-0.8. Because the loss function is 
-```python
+
+```
 d_loss_real = tf.reduce_mean(tf.nn.sigmoid_cross_entropy_with_logits(logits=D_logit, labels=tf.ones_like(D_logit)))
 d_loss_fake = tf.reduce_mean(tf.nn.sigmoid_cross_entropy_with_logits(logits=D_fake_logit, labels=tf.zeros_like(D_fake_logit)))
 dloss = d_loss_real + d_loss_fake
