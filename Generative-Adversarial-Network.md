@@ -23,7 +23,7 @@ dloss = d_loss_real + d_loss_fake
 ```
 If the generator is good enough that it can fool the discriminator, the ```dloss``` should be around 0.69, which is ideal in the case above. Therefore after epochs of training the result is very amazing. The images don't have any specific content, but they are pretty real on the first look.
 
-However, if the input is normalized from **[0, 255]** to **[-1, 1]. The produced images are very poor. Here is the result:
+However, if the input is normalized from **[0, 255]** to **[-1, 1]**. The produced images are very poor. Here is the result:
 <p align="center">
   [[https://github.com/Fishest/RandomCode/blob/master/ML/Tensorflow/GAN/cifar-fail.gif]]
 </p> 
@@ -38,3 +38,5 @@ With Cifar being successful, I also tried CelebA dataset on the basically same n
 The network failed to converge regardless of whether I normalized the images or not.
 
 It's interesting why this happens and currently I have absolutely no clue. I also tried other DCGAN code and it seems like some of them are working correctly, especially this one using Torch: [here](https://github.com/soumith/dcgan.torch). When I was running his code, the generated images are pretty decent on the first 23 epochs and converged to random noise (similar to the results I had) on the 24th and 25th epochs.
+
+Later I found that it's pretty difficult to train GAN successfully. The discriminator can easily become too powerful and destroys the generator, causing generator loss to spike. Some of the methods proposed are in fact weakening the discriminator by not using batch normalization, fewer layers and smaller layer dimensions. I personally feel that weakening the discriminator this way will damage the quality of the images and amount of information learned by the discriminator.
