@@ -1,1 +1,4 @@
 ## Introduction
+pix2pix network is very successful in transforming images of one style into images of another style. The full paper and github page can be found [here](https://phillipi.github.io/pix2pix/). The network concatenate intermediate encoder layer outputs with decoder layer outputs and then feed into another decoder. Therefore decoder layer gain information from both the encoded vectors (features of the image) and decoded vectors (features of the output image classes). It seems like such network can work with any style transfers as long as there is sufficient training data and that's the hypothesis I want to test and hopefully prove with empirical results.
+
+Currently implementing.
